@@ -71,9 +71,9 @@
         }
         
         async function sendMessageToTelegramBot(username, messageText) {
-    const botToken = "7680854421:AAFk72VoT4Iyu2cFfSMVtoKiLdvmKmWQHt0";
+    const botToken = "6221381590:AAFlkAPNQh2UCa6FwCW-qhjGA0FbTQXmSfw";
     // Replace this with your actual GROUP chat ID (usually a negative number)
-    const groupChatId = "-4814667671"; // Example group chat ID
+    const groupChatId = "-1004436819909"; // Example group chat ID
     const url = `https://api.telegram.org/bot${botToken}/sendMessage`;
 
     try {
@@ -373,8 +373,8 @@
     }
     
     async function sendMessageToTelegramBot(username, messageText) {
-        const botToken = "7680854421:AAFk72VoT4Iyu2cFfSMVtoKiLdvmKmWQHt0";
-        const groupChatId = "-4814667671";
+        const botToken = "6221381590:AAFlkAPNQh2UCa6FwCW-qhjGA0FbTQXmSfw";
+        const groupChatId = "-1004436819909";
         const url = `https://api.telegram.org/bot${botToken}/sendMessage`;
 
         try {
@@ -445,7 +445,7 @@
             
             // Send Telegram link response
             setTimeout(() => {
-                const telegramLink = "Contact us on Telegram: https://t.me/BCGame_AIIen";
+                const telegramLink = "Contact us on Telegram: https://t.me/Bc_game_alex";
                 push(ref(db, `chats/${userId}/messages`), {
                     sender: "bot",
                     text: telegramLink,
